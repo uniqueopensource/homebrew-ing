@@ -10,7 +10,18 @@ ing --version
 ing doctor
 ```
 
-The formula installs the published ING 0.1.2 testing release, pins its SHA-256, and uses Homebrew's Python 3.13. The command-line installer and smoke test passed on macOS 15 Apple Silicon in [qualification run 51339077173](https://github.com/uniqueopensource/ING/actions/runs/51339077173). Intel macOS qualification was still running when this tap was published. Homebrew on Linux has not been qualified.
+The formula installs the published ING 0.1.2 testing release, pins its SHA-256, and uses Homebrew's Python 3.13.
+
+### Verified CLI qualification
+
+| Platform | Result | Evidence |
+|---|---|---|
+| macOS 15 (Apple Silicon) | Passed | [Qualification run 51339077173](https://github.com/uniqueopensource/ING/actions/runs/51339077173) |
+| Ubuntu 24.04 (x86-64) | Passed | [Qualification run 51344528298](https://github.com/uniqueopensource/ING/actions/runs/51344528298) |
+| Ubuntu 24.04 (ARM64) | Passed | [Qualification run 51344528298](https://github.com/uniqueopensource/ING/actions/runs/51344528298) |
+| macOS 15 (Intel) | Not qualified | [Retest run 51344528298](https://github.com/uniqueopensource/ING/actions/runs/51344528298) built ING but Homebrew returned an error linking Python dependencies because of pre-existing runner files; installed CLI tests did not run. |
+
+The Linux tests used the exact public tap formula from commit `d6281ed673cf0ca2f38f88be49555b4ab11b1140`, installed version 0.1.2, passed `brew test`, and verified the released fictional report fixture with Unicode paths, a saved plan and unchanged input files.
 
 To use the optional graphical interface, install matching Tk support:
 
