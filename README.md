@@ -35,3 +35,10 @@ The GUI has not been qualified through this tap. See the [release documentation]
 Uninstall with `brew uninstall ing`. This removes the installed package, not your project documents.
 
 Licensed under Apache-2.0.
+
+<!-- CONTRIBUTORS:START -->
+<h2>Contributors <a href="https://github.com/uniqueopensource/homebrew-ing/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/homebrew-ing/main/.github/contributors/count.svg" alt="1" height="20" align="top"/></a></h2>
+<p>
+  <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/homebrew-ing/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+</p>
+<!-- CONTRIBUTORS:END -->
