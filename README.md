@@ -48,8 +48,9 @@ Uninstall with `brew uninstall ing`. This removes the installed package, not you
 Licensed under Apache-2.0.
 
 <!-- CONTRIBUTORS:START -->
-<h2>Contributors <a href="https://github.com/uniqueopensource/homebrew-ing/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/homebrew-ing/main/.github/contributors/count.svg" alt="1" height="20" align="top"/></a></h2>
+<h2>Contributors <a href="https://github.com/uniqueopensource/homebrew-ing/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/homebrew-ing/main/.github/contributors/count.svg" alt="2" height="20" align="top"/></a></h2>
 <p>
   <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/homebrew-ing/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+  <a href="https://github.com/claude" title="claude"><img src="https://raw.githubusercontent.com/uniqueopensource/homebrew-ing/main/.github/contributors/claude.svg" width="40" height="40" alt="claude"/></a>
 </p>
 <!-- CONTRIBUTORS:END -->
